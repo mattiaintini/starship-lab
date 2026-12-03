@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Starship Lab · Mattia Intini</title>
+<meta name="description" content="Starship e Super Heavy in 3D: modello interattivo, wireframe, sequenza di lancio. Costruito con Claude.">
+<link rel="preconnect" href="https://rsms.me/"><link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+<style>
+html,body{margin:0;height:100%;background:#020409;color:#fff;font-family:Inter,system-ui,sans-serif;overflow:hidden}
+#c{position:absolute;inset:0}
+.ui{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:6px;align-items:center;padding:6px;border-radius:12px;background:rgba(16,18,22,.72);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.08);flex-wrap:wrap;justify-content:center;max-width:94vw}
+.ui button{font:500 13px Inter,sans-serif;color:#A1A1AA;background:transparent;border:0;border-radius:8px;padding:9px 13px;cursor:pointer}
+.ui button:hover{color:#fff}
+.ui button.on{background:rgba(255,255,255,.1);color:#fff}
+.ui .go{background:#D97757;color:#fff}
+.ui .sep{width:1px;height:22px;background:rgba(255,255,255,.1);margin:0 4px}
+.top{position:absolute;left:24px;top:20px;pointer-events:none}
+.eb{font:600 11px Inter;letter-spacing:.14em;color:#A1A1AA;text-transform:uppercase}
+.h{font:600 20px Inter;margin-top:6px}
+.st{font:500 13px Inter;color:#A1A1AA;margin-top:4px}
+.hint{position:absolute;right:24px;top:22px;font:12px Inter;color:#71717A}
+.cr{position:absolute;right:24px;bottom:28px;font:12px Inter;color:#71717A}.cr a{color:#A1A1AA;text-decoration:none}
+@media(max-width:700px){.hint,.cr{display:none}}
+</style>  <script type="module" crossorigin src="./assets/index-D1AXICW5.js"></script>
+</head>
+<body><div id="c"></div>
+<div class="top"><div class="eb">Starship Lab</div><div class="h">Super Heavy + Starship</div><div class="st" id="st">Propellant load · T−40:00</div></div>
+<div class="hint">Trascina per ruotare · rotella per zoom</div>
+<div class="ui">
+<button data-m="lines">Lines</button><button data-m="shaded" class="on">Shaded</button><button data-m="full">Full</button>
+<span class="sep"></span><button id="go" class="go">Lancia</button><button id="rs">Reset</button>
+</div>
+<div class="cr">Modello illustrativo, non dati SpaceX · <a href="https://mattiaintini.com">mattiaintini.com</a></div></body></html>
